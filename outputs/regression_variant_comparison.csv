@@ -1,0 +1,3 @@
+variant,mean_abs_pct_error,median_abs_pct_error,win_rate_vs_other_pct,n_accounts
+regression_cumulative,10.56109299294064,3.0461911124527523,71.68544389364578,22190
+regression_increments,20.883086290804858,7.820335924110596,28.310049571879226,22190

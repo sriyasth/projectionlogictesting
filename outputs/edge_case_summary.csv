@@ -1,0 +1,16 @@
+edge_case_type,method,n_accounts,n_valid_projections,pct_valid,mean_abs_pct_error
+insufficient_data,linear_regression,888,0,0.0,
+insufficient_data,wma_linear,888,0,0.0,
+insufficient_data,wma_exp,888,0,0.0,
+insufficient_data,prior_month,888,0,0.0,
+insufficient_data,naive_run_rate,888,0,0.0,
+near_zero,linear_regression,1592,694,43.5929648241206,63.104978787058755
+near_zero,wma_linear,1592,694,43.5929648241206,61.98134781834149
+near_zero,wma_exp,1592,694,43.5929648241206,62.849185348621305
+near_zero,prior_month,1592,622,39.07035175879397,202.0304615110511
+near_zero,naive_run_rate,1592,694,43.5929648241206,61.043912032952385
+new_account_no_prior,linear_regression,350,130,37.142857142857146,31.524165230392903
+new_account_no_prior,wma_linear,350,130,37.142857142857146,27.44367068778956
+new_account_no_prior,wma_exp,350,130,37.142857142857146,25.739779961849802
+new_account_no_prior,prior_month,350,0,0.0,
+new_account_no_prior,naive_run_rate,350,130,37.142857142857146,28.08026679892094

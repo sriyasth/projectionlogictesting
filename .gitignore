@@ -1,0 +1,11 @@
+# Large data / output artifacts (exceed GitHub size limits)
+data/multi_period.csv
+outputs/daily_predictions.csv
+
+# Generic large CSV outputs
+outputs/*.csv
+
+# Python
+.venv/
+__pycache__/
+*.pyc
